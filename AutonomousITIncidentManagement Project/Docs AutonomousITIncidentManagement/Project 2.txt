@@ -1,0 +1,70 @@
+Step 3. Understand the important Python concepts
+
+Python concept	Why we use it
+
+import		Import external libraries
+def		Define reusable functions
+datetime	Capture date and time
+psutil.cpu_percent()	Read CPU utilization
+psutil.virtual_memory()	Read memory utilization
+psutil.disk_usage()	Read disk utilization
+csv.writer()	Store metrics in CSV
+while True	Continuously monitor
+try/except	Handle interruptions
+os.makedirs()	Create directories
+
+
+
+Step 4. Run the monitoring application
+Open the terminal at the project root.
+
+python -m data_collection.monitor
+
+
+After Output Sceen
+==================
+
+Your actual values will differ depending on your computer.
+
+The program collects information every five seconds.
+
+To stop the application, press:
+
+CTRL + C
+
+
+
+
+Step 5. Verify the generated dataset
+
+After running the application, open:
+
+dataset/server_metrics.csv
+
+Timestamp,CPU,Memory,Disk,Network_Sent,Network_Received
+2026-12-23 17:00:00,25.4,45.2,65.0,1250000,5600000
+2026-12-23 17:00:05,30.2,46.1,65.0,1260000,5620000
+2026-12-23 17:00:10,28.5,47.0,65.0,1270000,5640000
+2026-12-23 17:00:15,92.0,90.0,65.0,1300000,5700000
+
+
+This dataset becomes the input for our Data Science and Machine Learning modules.
+
+
+
+PART 3 – Implement Data Science using Python
+Now we have monitoring data. The next question is:
+
+How can we understand whether the collected server data is normal or abnormal?
+
+This is where Data Science comes into the picture.
+
+We will use:
+- Pandas – Data analysis.
+- NumPy – Numerical calculations.
+- Matplotlib – Charts and visualization.
+Step 1. Create the analysis program
+Create a new file:
+
+data_collection/analyze_data.py
+

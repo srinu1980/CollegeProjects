@@ -1,0 +1,11 @@
+psutil
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib
+requests
+langgraph
+langchain-ollama
+streamlit
+plotly

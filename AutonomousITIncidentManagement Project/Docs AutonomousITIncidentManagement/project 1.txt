@@ -1,0 +1,709 @@
+python 
+ML
+DS
+AIML
+
+
+
+
+Project implementation roadmap
+
+1. Environment setup
+   
+   Python, VS Code, virtual environment and required libraries.
+
+2. IT infrastructure monitoring
+   
+   Collect CPU, memory, disk and network metrics.
+
+3. Data analysis
+   
+   Use Pandas, NumPy and Matplotlib to analyze monitoring data.
+
+4. Machine Learning
+   
+   Implement anomaly detection using Isolation Forest.
+
+5. Generative AI integration
+   
+   Use Ollama and an LLM to analyze logs and explain incidents.
+
+6. Agentic AI implementation
+   
+   Build monitoring, detection, root-cause analysis and resolution agents using LangGraph.
+
+7. Automated resolution
+   
+   Implement predefined, controlled remediation actions with human approval.
+
+8. Dashboard and database
+   
+   Use Streamlit and SQLite to display incidents and their history.
+
+9. Final project preparation
+   
+   Testing, architecture diagrams, project documentation, PPT and demonstration.
+
+
+
+
+
+Part 1 – Environment Setup, and build the project module by module.
+
+Python 3.12+		Main programming language.
+
+Visual Studio Code	Development environment.
+
+Pandas and NumPy	Data processing and analysis.
+
+Scikit-learn		Machine learning and anomaly detection.
+
+Ollama			Run local language models.
+
+LangGraph		Agent workflow orchestration.
+
+Streamlit		Monitoring dashboard.
+
+====================
+
+2. Install the required software
+
+Download and install:
+1. Python: Download Python
+2. VS Code: Download VS Code
+During Python installation, select Add Python to PATH.
+
+
+python --version
+
+
+
+Expected output (example)
+
+Python 3.12.x
+pip --version
+
+
+=============================
+
+3. Create the project
+
+Create a folder in your Documents directory:
+
+AutonomousITIncidentManagement
+
+
+
+Open this folder in VS Code.
+
+In VS Code:
+- Select File → Open Folder.
+- Select AutonomousITIncidentManagement.
+- Open Terminal → New Terminal.
+
+
+
+4. Create a Python virtual environment
+
+A virtual environment keeps this project's Python libraries separate from other Python projects.
+
+python -m venv venv
+
+
+
+Activate the environment using PowerShell:
+.\venv\Scripts\Activate.ps1
+
+
+
+If you use Command Prompt:
+
+venv\Scripts\activate.bat
+
+After successful activation, you should see something similar to:
+
+(venv) C:\Users\YourName\Documents\AutonomousITIncidentManagement>
+
+
+
+5. Install the initial Python libraries
+
+For our first module, install the following libraries:
+
+pip install psutil pandas numpy matplotlib scikit-learn joblib
+
+
+What are these libraries used for?
+
+Library		Purpose
+==================================
+psutil		Collect CPU, RAM, disk and network metrics
+pandas		Process monitoring data
+numpy		Numerical calculations
+matplotlib	Generate monitoring graphs
+scikit-learn	Machine learning algorithms
+joblib		Save and load trained ML models
+
+
+
+
+Phase 3: Data Science with Python
+=================================
+Library		Purpose
+NumPy		Numerical calculations and arrays
+Pandas		Reading, manipulating and analyzing datasets
+Matplotlib	Data visualization
+Seaborn		Statistical visualization
+
+=======================================================
+
+
+
+Phase 4: Machine Learning Fundamentals
+=======================================
+
+Machine Learning: A branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions or decisions without explicitly programming every rule.
+
+
+Types of Machine Learning
+1. Supervised Learning
+
+The model learns using labeled data.
+
+Examples:
+- Student result prediction.
+- House price prediction.
+- Email spam detection.
+- Disease risk classification.
+
+2. Unsupervised Learning
+
+The model identifies patterns in unlabeled data.
+
+Examples:
+- Customer segmentation.
+- Shopping behavior analysis.
+- Grouping similar products.
+
+3. Reinforcement Learning
+
+The model learns through rewards and penalties.
+
+Examples:
+- Game-playing agents.
+- Robot navigation.
+- Automated decision-making.
+
+
+
+Important ML algorithms
+===============================
+
+Algorithm			Application
+-------------------------------------------
+Linear Regression	House price prediction
+Logistic Regression	Disease classification
+Decision Tree		Student result prediction
+Random Forest		Loan approval prediction
+K-Nearest Neighbors	Classification
+Naive Bayes		Spam email detection
+K-Means Clustering	Customer segmentation
+Support Vector Machine	Image classification
+
+-------------------------------------------------------
+
+
+
+Project Overview
+=============================
+
+This is an excellent final-year project for CSE, IT and AI/ML students. It is more advanced than a traditional Machine Learning project because it combines Data Science, Machine Learning, Generative AI, Agentic AI and IT automation.
+
+The objective is to develop an intelligent system that can automatically identify IT infrastructure problems, analyze their root causes, recommend corrective actions and, where authorized, execute resolution steps.
+
+1. Project overview
+Project title: Autonomous IT Incident Detection and Resolution Using AI Agents
+
+Problem statement:
+
+In IT organizations, infrastructure issues such as server downtime, high CPU utilization, memory exhaustion, application failures and database connectivity problems are commonly identified through monitoring systems.
+
+Traditionally:
+- Monitoring tools generate alerts.
+- IT support engineers analyze the alerts.
+- Engineers investigate logs.
+- They identify the root cause.
+- They manually execute corrective actions.
+- They update the incident management system.
+This process takes time and requires continuous human involvement.
+
+Proposed solution:
+
+Develop an AI-powered system that monitors IT infrastructure, detects incidents, analyzes logs, identifies possible root causes and uses AI agents to recommend or execute appropriate resolution actions.
+
+
+
+
+Project objective
+
+Develop an intelligent IT operations application that can:
+1. Monitor server health.
+2. Collect CPU, memory, disk and network information.
+3. Detect abnormal system behavior using Machine Learning.
+4. Analyze application error logs.
+5. Identify possible root causes using an LLM.
+6. Recommend appropriate resolution actions.
+7. Execute approved resolution actions.
+8. Verify whether the incident has been resolved.
+9. Maintain incident history and generate reports.
+
+
+
+
+Complete project development phases
+
+
+Development roadmap
+=====================
+
+1. Part 1 – Environment Setup
+   
+   Python installation, VS Code, virtual environment, libraries and project structure.
+
+2. Part 2 – Python IT Monitoring Application
+   
+   Collect system metrics using Python and psutil.
+3. Part 3 – Data Science
+   
+   Create datasets, analyze system metrics and visualize data.
+4. Part 4 – Machine Learning
+   
+   Implement anomaly detection using Isolation Forest.
+5. Part 5 – Generative AI
+   
+   Integrate Ollama and LLM for incident analysis.
+6. Part 6 – Agentic AI
+   
+   Develop multiple AI agents using LangGraph.
+7. Part 7 – Automated Resolution
+   
+   Develop approved remediation actions and verification.
+8. Part 8 – Application Development
+   
+   Integrate FastAPI, Streamlit and database.
+9. Part 9 – Final Integration
+   
+   Testing, documentation, deployment and presentation.
+
+
+
+Our initial application will work like this:
+
+- Python collects system information.
+- The monitoring module saves the information.
+- The detection module identifies abnormal metrics.
+- The incident module records the problem.
+
+
+
+
+Step 4. Create the project folder
+
+Create a folder named:
+AutonomousITIncidentManagement
+
+
+Open this folder in VS Code.
+
+Open the terminal:
+
+Terminal → New Terminal
+
+python -m venv venv
+
+
+This creates a virtual environment.
+
+
+What is a virtual environment?
+
+A virtual environment is an isolated Python environment for a particular project.
+
+For example:
+- Project A can use one version of a library.
+- Project B can use another version.
+- Their dependencies will not interfere with each other.
+
+Activate the virtual environment on Windows PowerShell:
+
+.\venv\Scripts\Activate.ps1
+
+
+
+If using Command Prompt:
+venv\Scripts\activate.bat
+
+
+Expected terminal:
+(venv) PS C:\...\AutonomousITIncidentManagement>
+
+
+Step 5. Install initial Python libraries
+For the first phase, install only the required packages.
+
+pip install psutil pandas numpy matplotlib
+
+
+Verify installation:
+pip list
+
+
+
+Create the project folder structure
+
+Now create the following folders and files in VS Code
+
+AutonomousITIncidentManagement/
+│
+├── venv/
+│
+├── dataset/
+│
+├── data_collection/
+│   ├── __init__.py
+│   └── monitor.py
+│
+├── incident_detection/
+│   ├── __init__.py
+│   └── incident_manager.py
+│
+├── logs/
+│
+├── models/
+│
+├── reports/
+│
+├── config/
+│
+├── main.py
+│
+└── requirements.txt
+
+
+
+Folder responsibilities
+==========================
+
+
+dataset			Stores monitoring datasets
+data_collection		Collects server information
+incident_detection	Identifies and records incidents
+logs			Stores application logs
+models			Stores trained ML models
+reports			Stores incident reports
+config			Stores application configuration
+main.py			Main application entry point
+
+
+Step 6. Create requirements.txt
+
+Open requirements.txt and add:
+
+psutil
+pandas
+numpy
+matplotlib
+
+
+Install the dependencies using:
+pip install -r requirements.txt
+
+
+
+
+Step 7. Write your first Python program
+
+Create main.py
+
+# Autonomous IT Incident Management System
+
+# Display project information
+
+print("======================================")
+print(" AUTONOMOUS IT INCIDENT MANAGEMENT")
+print("======================================")
+
+print("Project: AI-Based Incident Detection")
+print("Technology: Python, ML and AI Agents")
+
+print("--------------------------------------")
+
+print("System Status: Application Started")
+
+print("--------------------------------------")
+
+print("Welcome to IT Monitoring System")
+
+
+
+
+Execute:
+
+python main.py
+
+
+
+5. Understand the IT monitoring concept
+Before implementing the monitoring application, students should understand what we are monitoring.
+
+An operating system uses different resources to run applications.
+
+
+CPU Utilization
+==============
+Percentage of processor capacity currently being used.
+
+Example: CPU usage = 90%.
+
+
+Memory Utilization
+=====================
+Percentage of RAM currently being used.
+
+Example: Memory usage = 85%.
+
+
+Disk Utilization
+=================
+Percentage of disk storage currently occupied.
+
+Example: Disk usage = 75%.
+
+
+Network Activity
+
+Amount of data being sent and received by the system.
+
+
+
+What is an IT incident?
+An IT incident is an unexpected problem that affects the availability, performance or normal operation of an IT service.
+
+
+Examples:
+==========
+Incident		Possible reason
+High CPU usage		Excessive processing
+High memory usage	Memory leak
+Disk full		Excessive file storage
+Application unavailable	Service failure
+Database timeout	Connectivity or database issue
+
+Our application should identify these issues and help resolve them.
+
+
+
+
+PART 2 – Develop the Python IT Monitoring Application
+
+
+Now we will implement the first important module of our project.
+
+Objective: Collect real-time CPU, memory, disk and network information from the computer and save it into a CSV dataset.
+
+We will use the psutil Python library.
+
+
+
+Step 1. Understand psutil
+psutil stands for Process and System Utilities.
+
+It is a Python library used to retrieve information about:
+- CPU usage.
+- Memory usage.
+- Disk usage.
+- Network statistics.
+- Running processes.
+- System information.
+For our project, we will use it to monitor the system.
+Step 2. Implement the monitoring program
+Open:
+
+data_collection/monitor.py
+
+Add the following complete program.
+
+
+# Autonomous IT Incident Management
+# Module: IT Infrastructure Monitoring
+
+import psutil
+import time
+import csv
+import os
+
+from datetime import datetime
+
+
+# -----------------------------------------
+# Configuration
+# -----------------------------------------
+
+# Dataset file location
+DATASET_FILE = "dataset/server_metrics.csv"
+
+# Monitoring interval in seconds
+MONITOR_INTERVAL = 5
+
+
+# -----------------------------------------
+# Create dataset folder and CSV file
+# -----------------------------------------
+
+def create_dataset():
+
+    # Create dataset folder if it does not exist
+    os.makedirs("dataset", exist_ok=True)
+
+    # Create CSV file with column headers
+    if not os.path.exists(DATASET_FILE):
+
+        with open(DATASET_FILE, "w", newline="") as file:
+
+            writer = csv.writer(file)
+
+            writer.writerow([
+                "Timestamp",
+                "CPU",
+                "Memory",
+                "Disk",
+                "Network_Sent",
+                "Network_Received"
+            ])
+
+
+# -----------------------------------------
+# Collect system metrics
+# -----------------------------------------
+
+def collect_system_metrics():
+
+    # Get current timestamp
+    timestamp = datetime.now().strftime(
+        "%Y-%m-%d %H:%M:%S"
+    )
+
+    # Get CPU utilization
+    cpu = psutil.cpu_percent(interval=1)
+
+    # Get RAM utilization
+    memory = psutil.virtual_memory().percent
+
+    # Get disk utilization
+    disk = psutil.disk_usage("/").percent
+
+    # Get network statistics
+    network = psutil.net_io_counters()
+
+    network_sent = network.bytes_sent
+
+    network_received = network.bytes_recv
+
+    # Prepare monitoring information
+    metrics = {
+        "Timestamp": timestamp,
+        "CPU": cpu,
+        "Memory": memory,
+        "Disk": disk,
+        "Network_Sent": network_sent,
+        "Network_Received": network_received
+    }
+
+    return metrics
+
+
+# -----------------------------------------
+# Save metrics into CSV file
+# -----------------------------------------
+
+def save_metrics(metrics):
+
+    with open(DATASET_FILE, "a", newline="") as file:
+
+        writer = csv.writer(file)
+
+        writer.writerow(metrics.values())
+
+
+# -----------------------------------------
+# Display monitoring information
+# -----------------------------------------
+
+def display_metrics(metrics):
+
+    print("\n===================================")
+
+    print("       SERVER HEALTH STATUS")
+
+    print("===================================")
+
+    print("Timestamp:", metrics["Timestamp"])
+
+    print("CPU Usage:", metrics["CPU"], "%")
+
+    print("Memory Usage:", metrics["Memory"], "%")
+
+    print("Disk Usage:", metrics["Disk"], "%")
+
+    print("Network Sent:", metrics["Network_Sent"])
+
+    print("Network Received:", metrics["Network_Received"])
+
+    print("===================================")
+
+
+# -----------------------------------------
+# Main monitoring function
+# -----------------------------------------
+
+def start_monitoring():
+
+    print("IT Monitoring System Started")
+
+    create_dataset()
+
+    try:
+
+        while True:
+
+            # Collect metrics
+            metrics = collect_system_metrics()
+
+            # Display metrics
+            display_metrics(metrics)
+
+            # Save metrics
+            save_metrics(metrics)
+
+            # Wait before next collection
+            time.sleep(MONITOR_INTERVAL)
+
+    except KeyboardInterrupt:
+
+        print("\nMonitoring stopped by user.")
+
+        print("Monitoring data saved successfully.")
+
+
+# -----------------------------------------
+# Application entry point
+# -----------------------------------------
+
+if __name__ == "__main__":
+
+    start_monitoring()
+
+
+
+
+
